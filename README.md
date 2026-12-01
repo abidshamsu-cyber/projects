@@ -166,7 +166,7 @@ Primarily interested in opportunities in **Brescia and Milan, Italy**.
 
 📧 Email: abidshamsu@gmail.com
 
-💼 LinkedIn:
+💼 LinkedIn: doesn't work
 
 🐙 GitHub: `https://github.com/YOUR-GITHUB-USERNAME`
 
